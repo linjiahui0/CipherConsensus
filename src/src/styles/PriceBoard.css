@@ -1,0 +1,42 @@
+.price-panel {
+  display: grid;
+  gap: 16px;
+}
+
+.price-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.price-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 18px;
+  border: 1px solid rgba(27, 28, 32, 0.08);
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.asset-label {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.asset-name {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.price-values {
+  display: flex;
+  gap: 16px;
+}
+
+@media (max-width: 720px) {
+  .price-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
